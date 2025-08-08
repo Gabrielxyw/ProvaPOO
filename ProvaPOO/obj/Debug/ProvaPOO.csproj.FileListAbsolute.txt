@@ -1,0 +1,7 @@
+C:\ProvaVeiculos\ProvaPOO\bin\Debug\ProvaPOO.exe.config
+C:\ProvaVeiculos\ProvaPOO\bin\Debug\ProvaPOO.exe
+C:\ProvaVeiculos\ProvaPOO\bin\Debug\ProvaPOO.pdb
+C:\ProvaVeiculos\ProvaPOO\obj\Debug\ProvaPOO.csproj.AssemblyReference.cache
+C:\ProvaVeiculos\ProvaPOO\obj\Debug\ProvaPOO.csproj.CoreCompileInputs.cache
+C:\ProvaVeiculos\ProvaPOO\obj\Debug\ProvaPOO.exe
+C:\ProvaVeiculos\ProvaPOO\obj\Debug\ProvaPOO.pdb
